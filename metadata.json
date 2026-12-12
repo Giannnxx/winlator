@@ -1,0 +1,8 @@
+{
+  "name": "Winlator",
+  "description": "Android container and compatibility layer manager for running Windows x86_64 applications with Wine, Box64, DXVK, Turnip, VKD3D, and custom touch input controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
